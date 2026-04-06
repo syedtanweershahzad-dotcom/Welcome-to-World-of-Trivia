@@ -1,0 +1,90 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+}
+
+header {
+    background-color: #333;
+}
+
+/* FIX: same class name */
+.navgation-menu {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+}
+
+.navgation-menu a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.navgation-menu a:hover {
+    text-decoration: underline;
+}
+
+main {
+    padding: 20px;
+}
+
+/* FIX: margin */
+section {
+    margin: 20px 0;
+}
+
+.trivia-item {
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.trivia-item img {
+    width: 150px;
+    margin-right: 20px;
+}
+
+/* FIX: used properly */
+.categories-list {
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    padding: 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: auto;
+}
+
+input, textarea {
+    margin: 5px 0;
+    padding: 10px;
+}
+
+button {
+    background: #333;
+    color: white;
+    padding: 10px;
+}
+
+.contact-info {
+    text-align: center;
+}
+
+.subscribe-btn {
+    margin-top: 15px;
+}

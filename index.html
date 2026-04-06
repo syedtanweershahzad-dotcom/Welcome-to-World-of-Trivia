@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World of Trivia</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <!-- FIX: class name corrected -->
+        <ul class="navgation-menu">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#trivia">Trivia</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#scores">Scores</a></li>
+            <li><a href="#subscription">Subscription</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+<section id="home">
+    <h1>Welcome to World of Trivia</h1>
+    <p>
+        World of Trivia is a fun and engaging trivia game that tests your knowledge on a wide range of topics.
+    </p>
+</section>
+
+<section id="trivia">
+    <h2>Trivia Facts</h2>
+
+    <!-- FIX: proper structure -->
+    <div class="trivia-item">
+        <img src="images.jpg" alt="Famous Landmark">
+        <p>Explore amazing facts from around the world!</p>
+    </div>
+
+    <div class="trivia-item">
+        <img src="Pyramid.jpg" alt="Pyramid Of Egypt">
+        <p>The Great Pyramid of Giza is the oldest wonder.</p>
+    </div>
+
+    <div class="trivia-item">
+        <img src="Eiffel Tower.jpg" alt="Eiffel Tower">
+        <p>The Eiffel Tower was once the tallest structure.</p>
+    </div>
+
+    <div class="trivia-item">
+        <img src="Machu.jpg" alt="Machu Picchu">
+        <p>Machu Picchu is an Incan citadel in Peru.</p>
+    </div>
+</section>
+
+<section id="categories">
+    <h2>Categories</h2>
+
+    <!-- FIX: added class -->
+    <ul class="categories-list">
+        <li><a href="#">History</a></li>
+        <li><a href="#">Science</a></li>
+        <li><a href="#">Pop Culture</a></li>
+        <li><a href="#">Sports</a></li>
+        <li><a href="#">Geography</a></li>
+        <li><a href="#">Literature</a></li>
+        <li><a href="#">Music</a></li>
+        <li><a href="#">Movies</a></li>
+    </ul>
+</section>
+
+<section id="scores">
+    <h2>Scores</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Rank</th>
+                <th>Name</th>
+                <th>Score</th>
+                <th>Country</th>
+                <th>Category</th>
+                <th>Date</th> <!-- FIX: missing header -->
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>John Doe</td>
+                <td>100</td>
+                <td>USA</td>
+                <td>Geography</td>
+                <td>2026-06-20</td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>Jane Smith</td>
+                <td>95</td>
+                <td>Canada</td>
+                <td>History</td>
+                <td>2026-06-19</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+
+    <!-- FIX: form syntax -->
+    <form>
+        <label>Name:</label>
+        <input type="text" required>
+
+        <label>Email:</label>
+        <input type="email" required>
+
+        <label>Message:</label>
+        <textarea rows="4" required></textarea>
+
+        <input type="submit" value="Submit">
+    </form>
+
+    <!-- FIX: class name -->
+    <div class="contact-info">
+        <p>📧 info@worldoftrivia.com</p>
+        <p>📞 Phone: (123) 456-7890</p>
+    </div>
+</section>
+
+<section id="subscription">
+    <h2>Subscription</h2>
+
+    <form>
+        <input type="email" placeholder="Enter your email" required>
+        <button class="subscribe-btn">Subscribe</button>
+    </form>
+</section>
+
+</main>
+</body>
+</html>
